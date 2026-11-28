@@ -125,8 +125,8 @@ const SPEED_REF := 85.0
 
 var city: City
 var input: InputManager
-var rig: Node3D            # PlayerRig
-var crimes: Node           # CrimeSystem, optional
+var rig: PlayerRig            # procedural bone animation
+var crimes: CrimeSystem      # optional; null disables combat
 var camera: Camera3D
 var web_line: MeshInstance3D
 var anchor_marker: MeshInstance3D

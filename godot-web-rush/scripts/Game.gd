@@ -81,7 +81,7 @@ func _build_speed_blur() -> void:
     add_child(layer)
 
     _blur_mat = ShaderMaterial.new()
-    _blur_mat.shader = load("res://shaders/speed_blur.gdshader")
+    _blur_mat.shader = preload("res://shaders/speed_blur.gdshader")
 
     _blur_rect = ColorRect.new()
     _blur_rect.set_anchors_preset(Control.PRESET_FULL_RECT)
